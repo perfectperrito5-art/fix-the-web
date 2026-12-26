@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17251f">
+  <meta name="description" content="Campus news, events and announcements from KIUT.">
+  <title>KIUT — Campus Updates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" aria-label="Site header">
+    <div class="topbar">
+      <div class="topbar__identity-row">
+        <a class="brand" href="index.html" aria-label="KIUT campus updates home">
+          <span class="brand__name">KIUT</span>
+          <span class="brand__descriptor">CAMPUS UPDATES</span>
+        </a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme">
+          <svg class="theme-toggle__icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.2 15.1A8.4 8.4 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"/>
+          </svg>
+        </button>
+      </div>
+      <nav class="period-nav" aria-label="Filter updates by time period">
+        <button class="period-nav__arrow" id="period-previous" type="button" aria-label="Previous time period">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <span class="period-nav__label" id="period-label" aria-live="polite">Today</span>
+        <button class="period-nav__arrow" id="period-next" type="button" aria-label="Next time period">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content"></main>
+</body>
+</html>
