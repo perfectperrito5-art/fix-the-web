@@ -1,0 +1,212 @@
+/* KIUT campus updates — foundation and top bar only. */
+
+:root {
+  color-scheme: light;
+  --page-background: #f5f6f3;
+  --page-text: #202923;
+  --focus-ring: #f4d58b;
+  --header-text: #fff;
+  --header-overlay: linear-gradient(105deg, rgb(8 22 17 / 78%) 0%, rgb(8 22 17 / 55%) 48%, rgb(8 22 17 / 38%) 100%);
+  --header-image: url("https://raw.githubusercontent.com/perfectperrito5-art/Attendance/main/Health_Science_%26_Allied_Science_Building.jpg");
+  --font-family: "DM Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page-background: #111915;
+  --page-text: #edf1ed;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  min-width: 20rem;
+  background: var(--page-background);
+}
+
+body {
+  min-width: 20rem;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--page-background);
+  color: var(--page-text);
+  font-family: var(--font-family);
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+button, a { font: inherit; }
+
+button:focus-visible, a:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 0.3rem;
+}
+
+.site-header {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  width: 100%;
+  min-height: 34svh;
+  color: var(--header-text);
+  background-color: #17251f;
+  background-image: var(--header-overlay), var(--header-image);
+  background-position: center 48%;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.topbar {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  width: 100%;
+  margin: auto;
+  padding-block: 2.8% 1.8%;
+}
+
+.topbar__identity-row {
+  display: flex;
+  width: 90%;
+  min-height: 17svh;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 4%;
+  margin-inline: auto;
+}
+
+.brand {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.3rem;
+  color: inherit;
+  text-decoration: none;
+}
+
+.brand__name {
+  font-size: clamp(2rem, 4.2vw, 3.8rem);
+  font-weight: 700;
+  letter-spacing: 0.075em;
+  line-height: 1;
+}
+
+.brand__descriptor {
+  font-size: clamp(0.62rem, 0.85vw, 0.78rem);
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  opacity: 0.88;
+}
+
+/* Bare icon control with a generous, invisible hit area. */
+.theme-toggle {
+  display: grid;
+  flex: 0 0 auto;
+  width: 3.25rem;
+  aspect-ratio: 1;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.theme-toggle:hover { background: rgb(255 255 255 / 10%); }
+
+.theme-toggle__icon {
+  width: 1.35rem;
+  height: 1.35rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+}
+
+.period-nav {
+  display: flex;
+  width: 90%;
+  align-items: center;
+  justify-content: center;
+  gap: 1.1%;
+  margin-inline: auto;
+  color: inherit;
+}
+
+.period-nav__label {
+  min-width: 8.5rem;
+  text-align: center;
+  font-size: clamp(0.9rem, 1.15vw, 1.05rem);
+  font-weight: 500;
+  letter-spacing: 0.025em;
+}
+
+.period-nav__arrow {
+  display: grid;
+  width: 2.5rem;
+  aspect-ratio: 1;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  opacity: 0.82;
+  transition: opacity 150ms ease, background-color 150ms ease;
+}
+
+.period-nav__arrow:hover {
+  background: rgb(255 255 255 / 12%);
+  opacity: 1;
+}
+
+.period-nav__arrow svg {
+  width: 1.05rem;
+  height: 1.05rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+#main-content {
+  width: 100%;
+  min-height: 66svh;
+  background: var(--page-background);
+}
+
+@media (max-width: 48rem) {
+  .site-header {
+    min-height: 31svh;
+    background-position: center;
+  }
+  .topbar { padding-block: 5% 4%; }
+  .topbar__identity-row {
+    width: 88%;
+    min-height: 15svh;
+  }
+  .period-nav {
+    width: 88%;
+    gap: 2%;
+  }
+}
+
+@media (max-width: 30rem) {
+  .site-header { min-height: 29svh; }
+  .topbar__identity-row { min-height: 14svh; }
+  .brand__name { letter-spacing: 0.055em; }
+  .period-nav__label { min-width: 7.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
