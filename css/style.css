@@ -6,7 +6,7 @@
   --page-text: #202923;
   --focus-ring: #f4d58b;
   --header-text: #fff;
-  --header-overlay: linear-gradient(105deg, rgb(8 22 17 / 78%) 0%, rgb(8 22 17 / 55%) 48%, rgb(8 22 17 / 38%) 100%);
+  --header-overlay: linear-gradient(105deg, rgb(8 22 17 / 58%) 0%, rgb(8 22 17 / 38%) 48%, rgb(8 22 17 / 24%) 100%);
   --header-image: url("https://raw.githubusercontent.com/perfectperrito5-art/Attendance/main/Health_Science_%26_Allied_Science_Building.jpg");
   --font-family: "DM Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
@@ -61,7 +61,7 @@ button:focus-visible, a:focus-visible {
   flex-direction: column;
   width: 100%;
   margin: auto;
-  padding-block: 2.8% 1.8%;
+  padding-block: 2.2% 0.7%;
 }
 
 .topbar__identity-row {
@@ -72,6 +72,9 @@ button:focus-visible, a:focus-visible {
   justify-content: space-between;
   gap: 4%;
   margin-inline: auto;
+  padding: 1.1% 1.4%;
+  border-radius: 0.55rem;
+  background: rgb(5 17 12 / 13%);
 }
 
 .brand {
@@ -132,6 +135,9 @@ button:focus-visible, a:focus-visible {
   justify-content: center;
   gap: 1.1%;
   margin-inline: auto;
+  padding: 0.35% 1.4% 0.15%;
+  border-radius: 0.55rem;
+  background: rgb(5 17 12 / 7%);
   color: inherit;
 }
 
@@ -139,7 +145,7 @@ button:focus-visible, a:focus-visible {
   min-width: 8.5rem;
   text-align: center;
   font-size: clamp(0.9rem, 1.15vw, 1.05rem);
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: 0.025em;
 }
 
@@ -154,7 +160,7 @@ button:focus-visible, a:focus-visible {
   background: transparent;
   color: inherit;
   cursor: pointer;
-  opacity: 0.82;
+  opacity: 0.96;
   transition: opacity 150ms ease, background-color 150ms ease;
 }
 
@@ -170,7 +176,7 @@ button:focus-visible, a:focus-visible {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
-  stroke-width: 1.8;
+  stroke-width: 2.15;
 }
 
 #main-content {
@@ -184,19 +190,22 @@ button:focus-visible, a:focus-visible {
     min-height: 31svh;
     background-position: center;
   }
-  .topbar { padding-block: 5% 4%; }
+  .topbar { padding-block: 4.5% 1.2%; }
   .topbar__identity-row {
     width: 88%;
     min-height: 15svh;
+    padding: 1.8% 2%;
   }
   .period-nav {
     width: 88%;
     gap: 2%;
+    padding: 0.8% 2% 0.35%;
   }
 }
 
 @media (max-width: 30rem) {
   .site-header { min-height: 29svh; }
+  .topbar { padding-bottom: 0.8%; }
   .topbar__identity-row { min-height: 14svh; }
   .brand__name { letter-spacing: 0.055em; }
   .period-nav__label { min-width: 7.5rem; }
