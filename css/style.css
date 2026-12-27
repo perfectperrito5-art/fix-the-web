@@ -463,3 +463,69 @@ button:focus-visible, a:focus-visible {
     animation-iteration-count: 1 !important;
   }
 }
+
+/* Floating entry point for future event and announcement uploads. */
+.upload-fab {
+  position: fixed;
+  z-index: 15;
+  top: 54%;
+  right: 2.8%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  max-width: 20%;
+  padding: clamp(0.8rem, 1.15vw, 1.05rem) clamp(1rem, 1.45vw, 1.35rem);
+  border: 0;
+  border-radius: 999px;
+  background: #176b49;
+  color: #fff;
+  box-shadow: 0 0.45rem 1.4rem rgb(0 0 0 / 18%);
+  cursor: pointer;
+  font: inherit;
+  font-size: clamp(0.82rem, 0.95vw, 0.95rem);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  transform: translateY(-50%);
+  transition: background-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.upload-fab:hover {
+  background: #12583c;
+  box-shadow: 0 0.6rem 1.65rem rgb(0 0 0 / 22%);
+  transform: translateY(-50%) translateX(-0.15rem);
+}
+
+.upload-fab__icon {
+  display: block;
+  width: clamp(1.1rem, 1.35vw, 1.35rem);
+  height: auto;
+  aspect-ratio: 1;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: 2.1;
+  flex: 0 0 auto;
+}
+
+.upload-fab__label { overflow: hidden; text-overflow: ellipsis; }
+
+@media (max-width: 48rem) {
+  .upload-fab {
+    top: auto;
+    right: 4%;
+    bottom: max(1.2rem, env(safe-area-inset-bottom));
+    max-width: 72%;
+    padding: 0.9rem 1.15rem;
+    transform: none;
+  }
+
+  .upload-fab:hover { transform: translateY(-0.12rem); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .upload-fab { transition-duration: 0.01ms; }
+}
+
