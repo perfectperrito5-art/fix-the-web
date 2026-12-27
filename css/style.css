@@ -534,3 +534,16 @@ button:focus-visible, a:focus-visible {
   .upload-fab { transition-duration: 0.01ms; }
 }
 
+
+
+/* Empty result shown when the selected time period has no updates. */
+.media-empty-state {
+  display: grid;
+  min-height: clamp(12rem, 28vw, 24rem);
+  place-items: center;
+  margin: 0;
+  color: var(--footer-text);
+  font-size: clamp(0.95rem, 1.2vw, 1.1rem);
+  font-weight: 500;
+  text-align: center;
+}
