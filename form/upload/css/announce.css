@@ -54,8 +54,8 @@ a:focus-visible {
   z-index: 0;
   display: flex;
   width: 100%;
-  height: 34svh;
-  min-height: 12rem;
+  height: 50svh;
+  min-height: 0;
   align-items: flex-start;
   color: var(--header-text);
   background-color: #17251f;
@@ -96,7 +96,7 @@ a:focus-visible {
 
 .announce-brand__logo {
   display: block;
-  width: clamp(9rem, 19vw, 17rem);
+  width: clamp(10rem, 21vw, 18.5rem);
   max-height: 8.2svh;
   object-fit: contain;
   object-position: left center;
@@ -104,7 +104,7 @@ a:focus-visible {
 
 .theme-toggle {
   display: grid;
-  width: clamp(2.3rem, 3.25vw, 3.25rem);
+  width: clamp(2.6rem, 3.7vw, 3.6rem);
   flex: 0 0 auto;
   aspect-ratio: 1;
   place-items: center;
@@ -122,7 +122,7 @@ a:focus-visible {
 
 .theme-toggle__icon {
   display: block;
-  width: clamp(1.45rem, 1.8vw, 1.8rem);
+  width: clamp(1.6rem, 2vw, 2rem);
   height: auto;
   aspect-ratio: 1;
   fill: none;
@@ -133,7 +133,8 @@ a:focus-visible {
 }
 
 .announce-lower {
-  min-height: 66svh;
+  height: 50svh;
+  min-height: 0;
   background: var(--page-background);
   transition: background-color 180ms ease;
 }
@@ -160,8 +161,8 @@ a:focus-visible {
 
 @media (max-width: 48rem) {
   .announce-header {
-    height: 30svh;
-    min-height: 10rem;
+    height: 50svh;
+    min-height: 0;
   }
 
   .announce-header__inner {
@@ -170,11 +171,14 @@ a:focus-visible {
   }
 
   .announce-brand__logo {
-    width: clamp(7.2rem, 25vw, 10rem);
-    max-height: 7.5svh;
+    width: clamp(8rem, 27vw, 11rem);
+    max-height: 9svh;
   }
 
-  .announce-lower { min-height: 70svh; }
+  .announce-lower {
+    height: 50svh;
+    min-height: 0;
+  }
 
   .form-surface {
     width: 88%;
