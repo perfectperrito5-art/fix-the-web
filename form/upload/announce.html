@@ -100,13 +100,20 @@
         </div>
 
         <div class="form-actions">
-          <button class="submit-update" id="submit-update" type="button">
+          <button class="submit-update" id="submit-update" type="submit">
             Submit
             <span aria-hidden="true">→</span>
           </button>
         </div>
       </form>
     </section>
+
+    <div class="form-notification" id="form-notification" role="status" aria-live="polite" aria-atomic="true">
+      <span class="form-notification__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="m5 12.5 4.2 4.2L19 7"/></svg>
+      </span>
+      <span class="form-notification__message">Your update has been submitted.</span>
+    </div>
   </main>
 </body>
 </html>
