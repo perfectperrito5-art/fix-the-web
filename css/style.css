@@ -466,6 +466,7 @@ button:focus-visible, a:focus-visible {
 
 /* Floating entry point for future event and announcement uploads. */
 .upload-fab {
+  text-decoration: none;
   position: fixed;
   z-index: 15;
   top: 54%;
