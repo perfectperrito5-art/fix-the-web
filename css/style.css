@@ -279,7 +279,11 @@ button:focus-visible, a:focus-visible {
   align-items: center;
   gap: 0.55rem;
   padding: 0.45rem 0.7rem;
+  border: 0;
+  background: transparent;
   color: var(--page-text);
+  cursor: pointer;
+  font: inherit;
   font-size: clamp(0.88rem, 1vw, 0.98rem);
   font-weight: 600;
   text-decoration: none;
@@ -375,7 +379,6 @@ button:focus-visible, a:focus-visible {
   .media-section { width: 92%; }
   .media-grid { gap: 2.5%; }
   .media-side { gap: 2.5%; }
-  .site-header { min-height: 16svh; }
   .topbar { padding-bottom: 0.8%; }
   .topbar__identity-row { min-height: 11svh; }
   .brand__name { letter-spacing: 0.055em; }
