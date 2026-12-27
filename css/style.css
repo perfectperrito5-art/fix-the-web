@@ -5,6 +5,7 @@
   --page-background: #f5f6f3;
   --page-text: #202923;
   --media-placeholder: #e4e8e3;
+  --footer-text: #66716a;
   --focus-ring: #f4d58b;
   --header-text: #fff;
   --header-overlay: linear-gradient(105deg, rgb(8 22 17 / 58%) 0%, rgb(8 22 17 / 38%) 48%, rgb(8 22 17 / 24%) 100%);
@@ -17,6 +18,7 @@
   --page-background: #111915;
   --page-text: #edf1ed;
   --media-placeholder: #26352d;
+  --footer-text: #aab6ad;
 }
 
 * { box-sizing: border-box; }
@@ -44,17 +46,30 @@ button:focus-visible, a:focus-visible {
 }
 
 .site-header {
-  position: relative;
+  position: sticky;
+  top: 0;
+  z-index: 20;
   isolation: isolate;
   display: flex;
   width: 100%;
-  min-height: 22svh;
   color: var(--header-text);
   background-color: #17251f;
+}
+
+.site-header::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  content: "";
   background-image: var(--header-overlay), var(--header-image);
   background-position: center 48%;
   background-size: cover;
   background-repeat: no-repeat;
+  transition: opacity 220ms ease;
+}
+
+.site-header.is-compact::before {
+  opacity: 0.88;
 }
 
 .topbar {
@@ -63,13 +78,15 @@ button:focus-visible, a:focus-visible {
   flex-direction: column;
   width: 100%;
   margin: auto;
-  padding-block: 2.2% 0.7%;
+  padding-block: 1.8% 0.65%;
+  transition: padding 220ms ease;
 }
 
 .topbar__identity-row {
   display: flex;
   width: 90%;
-  min-height: 13svh;
+  min-height: 12svh;
+  transition: min-height 220ms ease, padding 220ms ease;
   align-items: flex-start;
   justify-content: space-between;
   gap: 4%;
@@ -137,7 +154,8 @@ button:focus-visible, a:focus-visible {
   justify-content: center;
   gap: 1.1%;
   margin-inline: auto;
-  padding: 0.35% 1.4% 0.15%;
+  padding: 0.3% 1.4% 0.1%;
+  transition: padding 220ms ease;
   border-radius: 0.55rem;
   background: rgb(5 17 12 / 7%);
   color: inherit;
@@ -187,6 +205,27 @@ button:focus-visible, a:focus-visible {
   background: var(--page-background);
 }
 
+.site-header.is-compact .topbar {
+  padding-block: 0.45% 0.25%;
+}
+
+.site-header.is-compact .topbar__identity-row {
+  min-height: 7svh;
+  padding-block: 0.55%;
+}
+
+.site-header.is-compact .period-nav {
+  padding-block: 0.08%;
+}
+
+.site-header.is-compact .brand__name {
+  font-size: clamp(1.55rem, 3vw, 2.6rem);
+}
+
+.site-header.is-compact .brand__descriptor {
+  font-size: clamp(0.52rem, 0.7vw, 0.66rem);
+}
+
 .media-section {
   width: 94%;
   margin-inline: auto;
@@ -229,6 +268,55 @@ button:focus-visible, a:focus-visible {
   aspect-ratio: 1.55 / 1;
 }
 
+.media-more {
+  display: flex;
+  justify-content: center;
+  padding-top: 2.2%;
+}
+
+.media-more__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.45rem 0.7rem;
+  color: var(--page-text);
+  font-size: clamp(0.88rem, 1vw, 0.98rem);
+  font-weight: 600;
+  text-decoration: none;
+  opacity: 0.78;
+  transition: opacity 160ms ease, gap 160ms ease;
+}
+
+.media-more__link:hover {
+  gap: 0.8rem;
+  opacity: 1;
+}
+
+.site-footer {
+  width: 100%;
+  padding: 2.2% 3% 2.6%;
+  color: var(--footer-text);
+}
+
+.site-footer__inner {
+  display: flex;
+  width: 94%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-inline: auto;
+  font-size: clamp(0.72rem, 0.9vw, 0.84rem);
+}
+
+.site-footer__name {
+  color: var(--page-text);
+  font-weight: 600;
+}
+
+.site-footer__credit {
+  text-align: right;
+}
+
 @media (max-width: 48rem) {
   .media-section {
     width: 92%;
@@ -258,14 +346,12 @@ button:focus-visible, a:focus-visible {
   .media-grid .media-placeholder {
     aspect-ratio: 1.35 / 1;
   }
-  .site-header {
-    min-height: 19svh;
-    background-position: center;
-  }
+  .site-header::before { background-position: center; }
+  .site-header.is-compact .topbar__identity-row { min-height: 6.5svh; }
   .topbar { padding-block: 4.5% 1.2%; }
   .topbar__identity-row {
     width: 88%;
-    min-height: 12svh;
+    min-height: 11svh;
     padding: 1.8% 2%;
   }
   .period-nav {
@@ -276,6 +362,16 @@ button:focus-visible, a:focus-visible {
 }
 
 @media (max-width: 30rem) {
+  .site-header.is-compact .topbar__identity-row { min-height: 6svh; }
+  .site-footer { padding-block: 5% 6%; }
+  .site-footer__inner {
+    width: 92%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+  }
+  .site-footer__credit { text-align: left; }
+  .media-more { padding-top: 4%; }
   .media-section { width: 92%; }
   .media-grid { gap: 2.5%; }
   .media-side { gap: 2.5%; }
