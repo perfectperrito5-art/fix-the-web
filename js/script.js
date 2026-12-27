@@ -27,7 +27,7 @@ const mediaItems = [
     mediaType: "image",
     hashtags: ["AWS", "Tech", "ICT"],
     uploaderName: "Leah Mollel",
-    uploadAt: "2026-12-27T15:00:00"
+    uploadAt: "2026-12-28T15:00:00"
   },
   {
     id: "update-002",
@@ -35,7 +35,7 @@ const mediaItems = [
     mediaType: "image",
     hashtags: ["Chapel", "KIUT"],
     uploaderName: "Imani",
-    uploadAt: "2026-12-26T14:00:00"
+    uploadAt: "2026-12-27T14:00:00"
   },
   {
     id: "update-003",
