@@ -21,13 +21,13 @@ You will receive a ready-made campus updates website containing a set of guided 
 After completing your work, update this README to document your implementation.
 Your documentation must include:
 
-1. **Project overview** Briefly explain what the website does.
-2. **Problems identified** Describe the issues you discovered.
-3. **Causes** Explain why the problems existed.
-4. **Solutions implemented** Explain how you corrected them.
-5. **Improvements made** Summarize the resulting improvements.
-6. **Technologies used** List the technologies used.
-7. **Deployment link** Provide the URL of your live website.
+1. **Project overview**  Briefly explain what the website does.
+2. **Problems identified**  Describe the issues you discovered.
+3. **Causes**  Explain why the problems existed.
+4. **Solutions implemented**  Explain how you corrected them.
+5. **Improvements made**  Summarize the resulting improvements.
+6. **Technologies used**  List the technologies used.
+7. **Deployment link**  Provide the URL of your live website.
 
 Your explanations should demonstrate technical understanding. Avoid simply listing the changes you made.
 
