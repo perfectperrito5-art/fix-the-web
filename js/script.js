@@ -132,6 +132,57 @@ function initialiseTheme() {
 function changePeriod(direction) {
   activePeriodIndex = (activePeriodIndex + direction + periods.length) % periods.length;
   periodLabel.textContent = periods[activePeriodIndex];
+  renderMedia(getMediaForActivePeriod());
+}
+
+function parseLocalDate(value) {
+  if (typeof value !== "string") return null;
+
+  const match = value.match(/^(\\d{4})-(\\d{1,2})-(\\d{1,2})(?:T(\\d{1,2}):(\\d{2})(?::(\\d{2}))?)?$/);
+  if (!match) return null;
+
+  const [, year, month, day, hour = "0", minute = "0", second = "0"] = match;
+  const date = new Date(
+    Number(year),
+    Number(month) - 1,
+    Number(day),
+    Number(hour),
+    Number(minute),
+    Number(second)
+  );
+
+  return Number.isNaN(date.getTime()) ? null : date;
+}
+
+function getPeriodBounds(period, now = new Date()) {
+  const start = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const end = new Date(start);
+  end.setDate(end.getDate() + 1);
+
+  if (period === "Yesterday") {
+    start.setDate(start.getDate() - 1);
+    end.setDate(end.getDate() - 1);
+  } else if (period === "This week") {
+    const daysSinceMonday = (start.getDay() + 6) % 7;
+    start.setDate(start.getDate() - daysSinceMonday);
+    end.setTime(start.getTime());
+    end.setDate(end.getDate() + 7);
+  } else if (period === "This month") {
+    start.setDate(1);
+    end.setFullYear(start.getFullYear(), start.getMonth() + 1, 1);
+  }
+
+  return { start, end };
+}
+
+function getMediaForActivePeriod() {
+  const period = periods[activePeriodIndex];
+  const { start, end } = getPeriodBounds(period);
+
+  return mediaItems.filter((item) => {
+    const uploadedAt = parseLocalDate(item.uploadedAt);
+    return uploadedAt && uploadedAt >= start && uploadedAt < end;
+  });
 }
 
 function createMediaItem(item, variant = "") {
@@ -194,6 +245,11 @@ function renderMedia(items) {
 
   if (orderedItems[0]) {
     featuredSlot.append(createMediaItem(orderedItems[0], "media-item--featured"));
+  } else {
+    const emptyState = document.createElement("p");
+    emptyState.className = "media-empty-state";
+    emptyState.textContent = `No updates found for ${periods[activePeriodIndex].toLowerCase()}.`;
+    featuredSlot.append(emptyState);
   }
 
   orderedItems.slice(1, 3).forEach((item) => sideSlot.append(createMediaItem(item)));
@@ -237,6 +293,6 @@ window.addEventListener("scroll", () => {
   }
 }, { passive: true });
 
-renderMedia(mediaItems);
+renderMedia(getMediaForActivePeriod());
 updateHeaderOnScroll();
 initialiseTheme();
