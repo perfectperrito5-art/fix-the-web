@@ -113,14 +113,6 @@ button:focus-visible, a:focus-visible {
   transition: width 280ms ease, max-height 280ms ease;
 }
 
-.brand__descriptor {
-  font-size: clamp(0.62rem, 0.85vw, 0.78rem);
-  font-weight: 500;
-  letter-spacing: 0.2em;
-  opacity: 0.88;
-  transition: font-size 280ms ease, letter-spacing 280ms ease, opacity 280ms ease;
-}
-
 .theme-toggle {
   display: grid;
   flex: 0 0 auto;
@@ -214,11 +206,6 @@ button:focus-visible, a:focus-visible {
 .site-header.is-compact .brand__logo {
   width: clamp(7.2rem, 15vw, 12.5rem);
   max-height: 5.2svh;
-}
-.site-header.is-compact .brand__descriptor {
-  font-size: clamp(0.5rem, 0.66vw, 0.62rem);
-  letter-spacing: 0.16em;
-  opacity: 0.82;
 }
 .site-header.is-compact .theme-toggle { width: clamp(2rem, 2.6vw, 2.6rem); }
 .site-header.is-compact .theme-toggle__icon { width: clamp(1.25rem, 1.5vw, 1.5rem); }
