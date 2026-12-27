@@ -18,7 +18,7 @@ let activePeriodIndex = 0;
 /*
  * Homepage demo media.
  * Keep media paths relative to index.html and preserve the original files.
- * Record shape: { id, mediaUrl, mediaType, hashtags, uploaderName, uploadedAt }.
+ * Record shape: { id, mediaUrl, mediaType, hashtags, uploaderName, uploadAt }.
  */
 const mediaItems = [
   {
@@ -27,7 +27,7 @@ const mediaItems = [
     mediaType: "image",
     hashtags: ["AWS", "Tech", "ICT"],
     uploaderName: "Leah Mollel",
-    uploadedAt: "2026-12-27T15:00:00"
+    uploadAt: "2026-12-27T15:00:00"
   },
   {
     id: "update-002",
@@ -35,7 +35,7 @@ const mediaItems = [
     mediaType: "image",
     hashtags: ["Chapel", "KIUT"],
     uploaderName: "Imani",
-    uploadedAt: "2026-12-26T14:00:00"
+    uploadAt: "2026-12-26T14:00:00"
   },
   {
     id: "update-003",
@@ -43,7 +43,7 @@ const mediaItems = [
     mediaType: "image",
     hashtags: ["Cyber", "DigitalClub", "Tech"],
     uploaderName: "Moses",
-    uploadedAt: "2026-12-07T13:00:00"
+    uploadAt: "2026-12-07T13:00:00"
   },
   {
     id: "update-004",
@@ -51,7 +51,7 @@ const mediaItems = [
     mediaType: "image",
     hashtags: ["Entrepreneurship", "Innovation", "Students"],
     uploaderName: "Lamine Yamal",
-    uploadedAt: "2026-5-27T12:00:00"
+    uploadAt: "2026-5-27T12:00:00"
   },
   {
     id: "update-005",
@@ -59,7 +59,7 @@ const mediaItems = [
     mediaType: "image",
     hashtags: ["Graduation", "KIUT"],
     uploaderName: "KIUT",
-    uploadedAt: "2026-11-27T11:00:00"
+    uploadAt: "2026-11-27T11:00:00"
   },
   {
     id: "update-006",
@@ -67,7 +67,7 @@ const mediaItems = [
     mediaType: "image",
     hashtags: ["Law", "Students", "KIUT"],
     uploaderName: "Sebastian Ally",
-    uploadedAt: "2026-2-27T10:00:00"
+    uploadAt: "2026-2-27T10:00:00"
   },
   {
     id: "update-007",
@@ -75,7 +75,7 @@ const mediaItems = [
     mediaType: "image",
     hashtags: ["Leadership", "CampusLife", "KIUT"],
     uploaderName: "Isaya Benson",
-    uploadedAt: "2026-7-2T09:00:00"
+    uploadAt: "2026-7-2T09:00:00"
   },
   {
     id: "update-008",
@@ -83,7 +83,7 @@ const mediaItems = [
     mediaType: "image",
     hashtags: ["TAFES", "Christmas", "CampusLife"],
     uploaderName: "Rodgers",
-    uploadedAt: "2026-12-25T08:00:00"
+    uploadAt: "2026-12-25T08:00:00"
   },
   {
     id: "update-009",
@@ -91,7 +91,7 @@ const mediaItems = [
     mediaType: "image",
     hashtags: ["TAMSA", "Health", "CampusLife"],
     uploaderName: "Dr Brian",
-    uploadedAt: "2026-4-27T07:00:00"
+    uploadAt: "2026-4-27T07:00:00"
   },
   {
     id: "update-010",
@@ -99,7 +99,7 @@ const mediaItems = [
     mediaType: "image",
     hashtags: ["Exams", "Humanities", "KIUT"],
     uploaderName: "Prof Allex",
-    uploadedAt: "2026-12-1T07:00:00"
+    uploadAt: "2026-12-1T07:00:00"
   }
 ];
 
@@ -138,7 +138,7 @@ function changePeriod(direction) {
 function parseLocalDate(value) {
   if (typeof value !== "string") return null;
 
-  const match = value.match(/^(\\d{4})-(\\d{1,2})-(\\d{1,2})(?:T(\\d{1,2}):(\\d{2})(?::(\\d{2}))?)?$/);
+  const match = value.match(/^(\d{4})-(\d{1,2})-(\d{1,2})(?:T(\d{1,2}):(\d{2})(?::(\d{2}))?)?$/);
   if (!match) return null;
 
   const [, year, month, day, hour = "0", minute = "0", second = "0"] = match;
@@ -180,8 +180,8 @@ function getMediaForActivePeriod() {
   const { start, end } = getPeriodBounds(period);
 
   return mediaItems.filter((item) => {
-    const uploadedAt = parseLocalDate(item.uploadedAt);
-    return uploadedAt && uploadedAt >= start && uploadedAt < end;
+    const uploadAt = parseLocalDate(item.uploadAt);
+    return uploadAt && uploadAt >= start && uploadAt < end;
   });
 }
 
@@ -235,8 +235,8 @@ function createMediaItem(item, variant = "") {
 
 function renderMedia(items) {
   const orderedItems = [...items].sort(
-    (a, b) => (parseLocalDate(b.uploadedAt)?.getTime() || 0) -
-      (parseLocalDate(a.uploadedAt)?.getTime() || 0)
+    (a, b) => (parseLocalDate(b.uploadAt)?.getTime() || 0) -
+      (parseLocalDate(a.uploadAt)?.getTime() || 0)
   );
 
   featuredSlot.replaceChildren();
