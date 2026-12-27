@@ -5,6 +5,7 @@ const themeToggle = document.querySelector("#theme-toggle");
 const periodLabel = document.querySelector("#period-label");
 const previousPeriodButton = document.querySelector("#period-previous");
 const nextPeriodButton = document.querySelector("#period-next");
+const siteHeader = document.querySelector(".site-header");
 
 const periods = ["Today", "Yesterday", "This week", "This month"];
 let activePeriodIndex = 0;
@@ -54,4 +55,19 @@ themeToggle.addEventListener("click", () => {
 previousPeriodButton.addEventListener("click", () => changePeriod(-1));
 nextPeriodButton.addEventListener("click", () => changePeriod(1));
 
+let scrollTicking = false;
+
+function updateHeaderOnScroll() {
+  siteHeader.classList.toggle("is-compact", window.scrollY > 48);
+  scrollTicking = false;
+}
+
+window.addEventListener("scroll", () => {
+  if (!scrollTicking) {
+    window.requestAnimationFrame(updateHeaderOnScroll);
+    scrollTicking = true;
+  }
+}, { passive: true });
+
+updateHeaderOnScroll();
 initialiseTheme();
