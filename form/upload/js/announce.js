@@ -56,6 +56,11 @@ announcementForm?.addEventListener("submit", (event) => {
 
   if (!announcementForm.reportValidity()) return;
 
+  const title = announcementForm.elements.title.value.trim();
+  const uploaderName = announcementForm.elements.uploaderName.value.trim();
+  const notificationMessage = formNotification.querySelector(".form-notification__message");
+
+  notificationMessage.innerHTML = `"${title}" was submitted by ${uploaderName}.`;
   formNotification.classList.add("is-visible");
   window.clearTimeout(notificationTimer);
   notificationTimer = window.setTimeout(() => {
