@@ -264,6 +264,7 @@ button:focus-visible, a:focus-visible {
 
 .media-side {
   display: grid;
+  aspect-ratio: 1.25 / 1;
   grid-template-rows: repeat(2, minmax(0, 1fr));
   gap: 4%;
 }
@@ -294,7 +295,7 @@ button:focus-visible, a:focus-visible {
   object-fit: cover;
 }
 
-.media-item--featured { aspect-ratio: 1.36 / 1; }
+.media-item--featured { aspect-ratio: 1.25 / 1; }
 .media-side .media-item { aspect-ratio: auto; }
 
 .media-item__tags {
@@ -353,7 +354,7 @@ button:focus-visible, a:focus-visible {
   margin-top: 1.5%;
 }
 
-.media-grid .media-item { aspect-ratio: 1.55 / 1; }
+.media-grid .media-item { aspect-ratio: 1.42 / 1; }
 .media-grid--extra { margin-top: 2.5%; }
 .media-grid[hidden] { display: none; }
 
