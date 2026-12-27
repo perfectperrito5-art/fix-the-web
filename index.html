@@ -17,7 +17,7 @@
     <div class="topbar">
       <div class="topbar__identity-row">
         <a class="brand" href="index.html" aria-label="KIUT campus updates home">
-          <span class="brand__name">KIUT</span>
+          <img class="brand__logo" src="images/logo_no_bg.png" alt="KIUT">
           <span class="brand__descriptor">CAMPUS UPDATES</span>
         </a>
         <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme">
@@ -37,28 +37,23 @@
       </nav>
     </div>
   </header>
+
   <main id="main-content">
-    <section class="media-section" aria-label="Campus media">
+    <section class="media-section" aria-label="Campus media and announcements">
       <div class="media-layout">
-        <div class="media-feature" aria-hidden="true"></div>
-        <div class="media-side">
-          <div class="media-placeholder" aria-hidden="true"></div>
-          <div class="media-placeholder" aria-hidden="true"></div>
-        </div>
-        <div class="media-grid">
-          <div class="media-placeholder" aria-hidden="true"></div>
-          <div class="media-placeholder" aria-hidden="true"></div>
-          <div class="media-placeholder" aria-hidden="true"></div>
-          <div class="media-placeholder" aria-hidden="true"></div>
-          <div class="media-placeholder" aria-hidden="true"></div>
-          <div class="media-placeholder" aria-hidden="true"></div>
-        </div>
+        <div class="media-slot media-slot--featured" id="media-featured"></div>
+        <div class="media-side" id="media-side"></div>
+        <div class="media-grid" id="media-grid"></div>
+        <div class="media-grid media-grid--extra" id="media-grid-extra" hidden></div>
       </div>
       <div class="media-more">
-        <button class="media-more__link" type="button">Show more <span aria-hidden="true">→</span></button>
+        <button class="media-more__link" id="media-show-more" type="button" aria-expanded="false" aria-controls="media-grid-extra">
+          Show more <span aria-hidden="true">→</span>
+        </button>
       </div>
     </section>
   </main>
+
   <footer class="site-footer">
     <div class="site-footer__inner">
       <span class="site-footer__name">KIUT Campus Updates</span>
