@@ -92,6 +92,14 @@ const mediaItems = [
     hashtags: ["TAMSA", "Health", "CampusLife"],
     uploaderName: "Dr Brian",
     uploadedAt: "2026-12-27T07:00:00"
+  },
+  {
+    id: "update-010",
+    mediaUrl: "images/general/cat1.jpeg",
+    mediaType: "image",
+    hashtags: ["Exams", "Humanities", "KIUT"],
+    uploaderName: "Prof Allex",
+    uploadedAt: "2026-12-27T07:00:00"
   }
 ];
 
