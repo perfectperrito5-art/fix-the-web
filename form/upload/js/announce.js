@@ -46,3 +46,19 @@ mediaInput?.addEventListener("change", () => {
   const selectedFile = mediaInput.files?.[0];
   mediaFileName.textContent = selectedFile ? selectedFile.name : "No file selected";
 });
+
+const announcementForm = document.querySelector("#announcement-form");
+const formNotification = document.querySelector("#form-notification");
+let notificationTimer;
+
+announcementForm?.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  if (!announcementForm.reportValidity()) return;
+
+  formNotification.classList.add("is-visible");
+  window.clearTimeout(notificationTimer);
+  notificationTimer = window.setTimeout(() => {
+    formNotification.classList.remove("is-visible");
+  }, 3600);
+});
