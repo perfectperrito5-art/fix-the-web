@@ -12,7 +12,7 @@ const mediaGrid = document.querySelector("#media-grid");
 const extraMediaGrid = document.querySelector("#media-grid-extra");
 const showMoreButton = document.querySelector("#media-show-more");
 
-const periods = ["Today", "Yesterday", "This week", "This month"];
+const periods = ["Today", "Yesterday", "This week", "This month", "This year"];
 let activePeriodIndex = 0;
 
 /*
@@ -170,6 +170,9 @@ function getPeriodBounds(period, now = new Date()) {
   } else if (period === "This month") {
     start.setDate(1);
     end.setFullYear(start.getFullYear(), start.getMonth() + 1, 1);
+  } else if (period === "This year") {
+    start.setMonth(0, 1);
+    end.setFullYear(start.getFullYear() + 1, 0, 1);
   }
 
   return { start, end };
