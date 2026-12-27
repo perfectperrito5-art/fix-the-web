@@ -38,3 +38,11 @@ themeToggle.addEventListener("click", () => {
 });
 
 initialiseTheme();
+
+const mediaInput = document.querySelector("#update-media");
+const mediaFileName = document.querySelector("#media-file-name");
+
+mediaInput?.addEventListener("change", () => {
+  const selectedFile = mediaInput.files?.[0];
+  mediaFileName.textContent = selectedFile ? selectedFile.name : "No file selected";
+});
