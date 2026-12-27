@@ -18,14 +18,6 @@ You will receive a ready-made campus updates website containing a set of guided 
 
 ## Competition challenges
 
-The guided challenges cover:
-
-- Theme behaviour between the homepage and announcement page.
-- Image loading and optimization.
-- Safe handling of form input.
-- Responsive layout issues.
-- Inconsistent CSS styling, including colours and navigation.
-
 Read [BUGS.md](BUGS.md) for the challenge descriptions and investigation clues. The aim is to understand and fix the underlying problems, not simply to change appearances until they look different.
 
 ## Important: demonstration website limitations
