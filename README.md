@@ -16,6 +16,21 @@ You will receive a ready-made campus updates website containing a set of guided 
 8. **Deploy** your corrected website using GitHub Pages.
 9. **Submit** the URL of your public GitHub repository using the competition submission instructions.
 
+## Required README Documentation
+
+After completing your work, update this README to document your implementation.
+Your documentation must include:
+
+1. **Project overview** Briefly explain what the website does.
+2. **Problems identified** Describe the issues you discovered.
+3. **Causes** Explain why the problems existed.
+4. **Solutions implemented** Explain how you corrected them.
+5. **Improvements made** Summarize the resulting improvements.
+6. **Technologies used** List the technologies used.
+7. **Deployment link** Provide the URL of your live website.
+
+Your explanations should demonstrate technical understanding. Avoid simply listing the changes you made.
+
 ## Competition challenges
 
 Read [BUGS.md](BUGS.md) for the challenge descriptions and investigation clues. The aim is to understand and fix the underlying problems, not simply to change appearances until they look different.
@@ -62,5 +77,7 @@ Your repository should make it easy to review:
 - The fixes you implemented.
 - Your explanation of each identified issue.
 - The checks you performed to verify your fixes.
+- Your source code and README are complete.
+- Your website is successfully deployed in Github pages.
 
 Good luck, and focus on understanding the code before changing it.
