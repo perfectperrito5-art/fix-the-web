@@ -277,6 +277,7 @@ button:focus-visible, a:focus-visible {
   justify-content: flex-end;
   gap: 0;
   overflow: hidden;
+  padding-bottom: 0.65rem;
 }
 
 .media-item__visual {
@@ -421,6 +422,7 @@ button:focus-visible, a:focus-visible {
   .media-grid .media-item { aspect-ratio: 1.2 / 1; }
   .media-item__tags { margin-top: 0.55rem; }
   .media-item__uploader { margin-top: 0.45rem; }
+  .media-item { padding-bottom: 0.5rem; }
   .site-header::before { background-position: center; }
   .site-header.is-compact .topbar__identity-row { min-height: 6.5svh; }
   .topbar { padding-block: 4.5% 1.2%; }
