@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17251f">
+  <meta name="description" content="Share a campus event or announcement with the KIUT community.">
+  <title>Announce an Update — KIUT Campus Updates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/style.css">
+  <link rel="stylesheet" href="announce.css">
+</head>
+<body class="announce-page">
+  <header class="site-header announce-header">
+    <div class="topbar">
+      <div class="topbar__identity-row">
+        <a class="brand" href="../../index.html" aria-label="KIUT campus updates home">
+          <img class="brand__logo" src="../../images/logo_no_bg.png" alt="KIUT">
+        </a>
+        <a class="announce-back" href="../../index.html">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          <span>Back to updates</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="announce-main">
+    <section class="announce-intro" aria-labelledby="announce-title">
+      <p class="announce-eyebrow">KIUT CAMPUS UPDATES</p>
+      <h1 id="announce-title">Share an update.</h1>
+      <p class="announce-lead">Have an event or announcement for the KIUT community? Add the details below.</p>
+    </section>
+
+    <section class="announce-panel" aria-label="Event and announcement details">
+      <form class="announce-form">
+        <div class="announce-field">
+          <label for="update-type">What are you sharing?</label>
+          <select id="update-type" name="updateType" required>
+            <option value="" selected disabled>Select an update type</option>
+            <option value="event">Event</option>
+            <option value="announcement">Announcement</option>
+          </select>
+        </div>
+
+        <div class="announce-field">
+          <label for="update-title">Title</label>
+          <input id="update-title" name="title" type="text" placeholder="Give your update a clear title" required>
+        </div>
+
+        <div class="announce-field">
+          <label for="update-description">Description</label>
+          <textarea id="update-description" name="description" rows="5" placeholder="Share the important details..." required></textarea>
+        </div>
+
+        <div class="announce-field-row">
+          <div class="announce-field">
+            <label for="update-date">Date</label>
+            <input id="update-date" name="date" type="date">
+          </div>
+          <div class="announce-field">
+            <label for="update-time">Time <span class="announce-optional">Optional</span></label>
+            <input id="update-time" name="time" type="time">
+          </div>
+        </div>
+
+        <div class="announce-field">
+          <label for="update-location">Venue / Location <span class="announce-optional">Optional</span></label>
+          <input id="update-location" name="location" type="text" placeholder="Where will it take place?">
+        </div>
+
+        <div class="announce-field">
+          <label for="update-media">Add a photo or video <span class="announce-optional">Optional</span></label>
+          <label class="announce-upload" for="update-media">
+            <span class="announce-upload__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 16V4m-5 5 5-5 5 5M4 16v4h16v-4"/></svg>
+            </span>
+            <span class="announce-upload__copy"><strong>Choose a file</strong><span>Image or video for your update</span></span>
+          </label>
+          <input class="announce-file-input" id="update-media" name="media" type="file" accept="image/*,video/*">
+        </div>
+
+        <div class="announce-field">
+          <label for="update-tags">Hashtags <span class="announce-optional">Optional</span></label>
+          <input id="update-tags" name="hashtags" type="text" placeholder="e.g. KIUT, ICT, SPORTS">
+          <small class="announce-hint">Separate hashtags with commas.</small>
+        </div>
+
+        <div class="announce-field">
+          <label for="uploader-name">Your name</label>
+          <input id="uploader-name" name="uploaderName" type="text" placeholder="Name of the person or group sharing this" required>
+        </div>
+
+        <div class="announce-form__actions">
+          <a class="announce-cancel" href="../../index.html">Cancel</a>
+          <button class="announce-submit" type="button">Publish update <span aria-hidden="true">→</span></button>
+        </div>
+        <p class="announce-form__note">This page is currently a design-stage form. Publishing will be connected in a later implementation stage.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer announce-footer">
+    <div class="site-footer__inner">
+      <span class="site-footer__name">KIUT Campus Updates</span>
+      <span class="site-footer__credit">Campus news · Events · Announcements</span>
+    </div>
+  </footer>
+</body>
+</html>
