@@ -31,8 +31,82 @@
 
     <section class="announce-lower" aria-hidden="true"></section>
 
-    <section class="form-surface" aria-label="Announcement form area">
-      <!-- Form criteria and fields will be designed separately. -->
+    <section class="form-surface" aria-labelledby="form-heading">
+      <div class="form-heading">
+        <span class="form-eyebrow">KIUT CAMPUS UPDATES</span>
+        <h1 id="form-heading">Share an update</h1>
+        <p>Submit a campus moment, event or announcement.</p>
+      </div>
+
+      <form class="announcement-form" id="announcement-form">
+        <div class="form-field">
+          <label for="update-title">Title</label>
+          <input
+            id="update-title"
+            name="title"
+            type="text"
+            placeholder="Give your update a title"
+            autocomplete="off"
+            required
+          >
+        </div>
+
+        <div class="form-field">
+          <label for="update-hashtags">Hashtags</label>
+          <input
+            id="update-hashtags"
+            name="hashtags"
+            type="text"
+            placeholder="#KIUT  #CampusUpdates"
+            autocomplete="off"
+            required
+          >
+          <small>Separate multiple hashtags with spaces or commas.</small>
+        </div>
+
+        <div class="form-field">
+          <label for="update-media">Image or video</label>
+          <label class="media-upload" for="update-media">
+            <span class="media-upload__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M4 15.5v3A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5v-3"/>
+              </svg>
+            </span>
+            <span class="media-upload__copy">
+              <strong>Choose an image or video</strong>
+              <span id="media-file-name">No file selected</span>
+            </span>
+            <span class="media-upload__browse">Browse</span>
+          </label>
+          <input
+            class="media-upload__input"
+            id="update-media"
+            name="media"
+            type="file"
+            accept="image/*,video/*"
+            required
+          >
+        </div>
+
+        <div class="form-field">
+          <label for="uploader-name">Uploader name</label>
+          <input
+            id="uploader-name"
+            name="uploaderName"
+            type="text"
+            placeholder="Enter your name"
+            autocomplete="name"
+            required
+          >
+        </div>
+
+        <div class="form-actions">
+          <button class="submit-update" id="submit-update" type="button">
+            Submit update
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </form>
     </section>
   </main>
 </body>
