@@ -4,6 +4,7 @@
   color-scheme: light;
   --page-background: #f5f6f3;
   --page-text: #202923;
+  --media-placeholder: #e4e8e3;
   --focus-ring: #f4d58b;
   --header-text: #fff;
   --header-overlay: linear-gradient(105deg, rgb(8 22 17 / 58%) 0%, rgb(8 22 17 / 38%) 48%, rgb(8 22 17 / 24%) 100%);
@@ -15,6 +16,7 @@
   color-scheme: dark;
   --page-background: #111915;
   --page-text: #edf1ed;
+  --media-placeholder: #26352d;
 }
 
 * { box-sizing: border-box; }
@@ -185,7 +187,77 @@ button:focus-visible, a:focus-visible {
   background: var(--page-background);
 }
 
+.media-section {
+  width: 94%;
+  margin-inline: auto;
+  padding-block: 3.2% 4%;
+}
+
+.media-layout {
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  gap: 1.15%;
+}
+
+.media-feature,
+.media-placeholder {
+  min-width: 0;
+  border-radius: 0.65rem;
+  background: var(--media-placeholder);
+}
+
+.media-feature {
+  aspect-ratio: 1.36 / 1;
+}
+
+.media-side {
+  display: grid;
+  min-width: 0;
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 2.1%;
+}
+
+.media-grid {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.15%;
+  margin-top: 1.15%;
+}
+
+.media-grid .media-placeholder {
+  aspect-ratio: 1.55 / 1;
+}
+
 @media (max-width: 48rem) {
+  .media-section {
+    width: 92%;
+    padding-block: 4.5% 5%;
+  }
+  .media-layout {
+    grid-template-columns: 1fr;
+    gap: 2.2%;
+  }
+  .media-feature {
+    aspect-ratio: 16 / 9;
+  }
+  .media-side {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: none;
+    gap: 2%;
+    margin-top: 2.2%;
+  }
+  .media-side .media-placeholder {
+    aspect-ratio: 1.4 / 1;
+  }
+  .media-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2%;
+    margin-top: 2.2%;
+  }
+  .media-grid .media-placeholder {
+    aspect-ratio: 1.35 / 1;
+  }
   .site-header {
     min-height: 19svh;
     background-position: center;
@@ -204,6 +276,9 @@ button:focus-visible, a:focus-visible {
 }
 
 @media (max-width: 30rem) {
+  .media-section { width: 92%; }
+  .media-grid { gap: 2.5%; }
+  .media-side { gap: 2.5%; }
   .site-header { min-height: 16svh; }
   .topbar { padding-bottom: 0.8%; }
   .topbar__identity-row { min-height: 11svh; }
