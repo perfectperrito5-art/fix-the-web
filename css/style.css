@@ -46,7 +46,7 @@ button:focus-visible, a:focus-visible {
   isolation: isolate;
   display: flex;
   width: 100%;
-  min-height: 27svh;
+  min-height: 22svh;
   color: var(--header-text);
   background-color: #17251f;
   background-image: var(--header-overlay), var(--header-image);
@@ -187,7 +187,7 @@ button:focus-visible, a:focus-visible {
 
 @media (max-width: 48rem) {
   .site-header {
-    min-height: 25svh;
+    min-height: 19svh;
     background-position: center;
   }
   .topbar { padding-block: 4.5% 1.2%; }
@@ -204,7 +204,7 @@ button:focus-visible, a:focus-visible {
 }
 
 @media (max-width: 30rem) {
-  .site-header { min-height: 23svh; }
+  .site-header { min-height: 16svh; }
   .topbar { padding-bottom: 0.8%; }
   .topbar__identity-row { min-height: 11svh; }
   .brand__name { letter-spacing: 0.055em; }
