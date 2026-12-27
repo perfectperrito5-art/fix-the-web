@@ -235,7 +235,8 @@ function createMediaItem(item, variant = "") {
 
 function renderMedia(items) {
   const orderedItems = [...items].sort(
-    (a, b) => new Date(b.uploadedAt) - new Date(a.uploadedAt)
+    (a, b) => (parseLocalDate(b.uploadedAt)?.getTime() || 0) -
+      (parseLocalDate(a.uploadedAt)?.getTime() || 0)
   );
 
   featuredSlot.replaceChildren();
