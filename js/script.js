@@ -25,24 +25,24 @@ const mediaItems = [
     id: "update-001",
     mediaUrl: "images/general/AWS.jpeg",
     mediaType: "image",
-    hashtags: ["AWS", "Technology", "Training"],
-    uploaderName: "KIUT",
+    hashtags: ["AWS", "Tech", "ICT"],
+    uploaderName: "Leah Mollel",
     uploadedAt: "2026-12-27T15:00:00"
   },
   {
     id: "update-002",
     mediaUrl: "images/general/chapel.webp",
     mediaType: "image",
-    hashtags: ["Chapel", "CampusLife", "KIUT"],
-    uploaderName: "KIUT",
-    uploadedAt: "2026-12-27T14:00:00"
+    hashtags: ["Chapel", "KIUT"],
+    uploaderName: "Imani",
+    uploadedAt: "2026-12-26T14:00:00"
   },
   {
     id: "update-003",
     mediaUrl: "images/general/cyberDec.jpeg",
     mediaType: "image",
-    hashtags: ["Cybersecurity", "DigitalClub", "Technology"],
-    uploaderName: "KIUT",
+    hashtags: ["Cyber", "DigitalClub", "Tech"],
+    uploaderName: "Moses",
     uploadedAt: "2026-12-27T13:00:00"
   },
   {
@@ -50,14 +50,14 @@ const mediaItems = [
     mediaUrl: "images/general/entrepre.jpeg",
     mediaType: "image",
     hashtags: ["Entrepreneurship", "Innovation", "Students"],
-    uploaderName: "KIUT",
+    uploaderName: "Lamine Yamal",
     uploadedAt: "2026-12-27T12:00:00"
   },
   {
     id: "update-005",
     mediaUrl: "images/general/kiutgradu.jpeg",
     mediaType: "image",
-    hashtags: ["Graduation", "KIUT", "Achievement"],
+    hashtags: ["Graduation", "KIUT"],
     uploaderName: "KIUT",
     uploadedAt: "2026-12-27T11:00:00"
   },
@@ -66,15 +66,15 @@ const mediaItems = [
     mediaUrl: "images/general/law.jpeg",
     mediaType: "image",
     hashtags: ["Law", "Students", "KIUT"],
-    uploaderName: "KIUT",
+    uploaderName: "Sebastian Ally",
     uploadedAt: "2026-12-27T10:00:00"
   },
   {
     id: "update-007",
     mediaUrl: "images/general/leadership.webp",
     mediaType: "image",
-    hashtags: ["Leadership", "CampusLife", "Students"],
-    uploaderName: "KIUT",
+    hashtags: ["Leadership", "CampusLife", "KIUT"],
+    uploaderName: "Isaya Benson",
     uploadedAt: "2026-12-27T09:00:00"
   },
   {
@@ -82,7 +82,7 @@ const mediaItems = [
     mediaUrl: "images/general/tafesXMAS.jpeg",
     mediaType: "image",
     hashtags: ["TAFES", "Christmas", "CampusLife"],
-    uploaderName: "KIUT",
+    uploaderName: "Rodgers",
     uploadedAt: "2026-12-27T08:00:00"
   },
   {
@@ -90,7 +90,7 @@ const mediaItems = [
     mediaUrl: "images/general/tamsaafya.jpeg",
     mediaType: "image",
     hashtags: ["TAMSA", "Health", "CampusLife"],
-    uploaderName: "KIUT",
+    uploaderName: "Dr Brian",
     uploadedAt: "2026-12-27T07:00:00"
   }
 ];
