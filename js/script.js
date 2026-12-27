@@ -43,7 +43,7 @@ const mediaItems = [
     mediaType: "image",
     hashtags: ["Cyber", "DigitalClub", "Tech"],
     uploaderName: "Moses",
-    uploadedAt: "2026-12-27T13:00:00"
+    uploadedAt: "2026-12-07T13:00:00"
   },
   {
     id: "update-004",
@@ -51,7 +51,7 @@ const mediaItems = [
     mediaType: "image",
     hashtags: ["Entrepreneurship", "Innovation", "Students"],
     uploaderName: "Lamine Yamal",
-    uploadedAt: "2026-12-27T12:00:00"
+    uploadedAt: "2026-5-27T12:00:00"
   },
   {
     id: "update-005",
@@ -59,7 +59,7 @@ const mediaItems = [
     mediaType: "image",
     hashtags: ["Graduation", "KIUT"],
     uploaderName: "KIUT",
-    uploadedAt: "2026-12-27T11:00:00"
+    uploadedAt: "2026-11-27T11:00:00"
   },
   {
     id: "update-006",
@@ -67,7 +67,7 @@ const mediaItems = [
     mediaType: "image",
     hashtags: ["Law", "Students", "KIUT"],
     uploaderName: "Sebastian Ally",
-    uploadedAt: "2026-12-27T10:00:00"
+    uploadedAt: "2026-2-27T10:00:00"
   },
   {
     id: "update-007",
@@ -75,7 +75,7 @@ const mediaItems = [
     mediaType: "image",
     hashtags: ["Leadership", "CampusLife", "KIUT"],
     uploaderName: "Isaya Benson",
-    uploadedAt: "2026-12-27T09:00:00"
+    uploadedAt: "2026-7-2T09:00:00"
   },
   {
     id: "update-008",
@@ -83,7 +83,7 @@ const mediaItems = [
     mediaType: "image",
     hashtags: ["TAFES", "Christmas", "CampusLife"],
     uploaderName: "Rodgers",
-    uploadedAt: "2026-12-27T08:00:00"
+    uploadedAt: "2026-12-25T08:00:00"
   },
   {
     id: "update-009",
@@ -91,7 +91,7 @@ const mediaItems = [
     mediaType: "image",
     hashtags: ["TAMSA", "Health", "CampusLife"],
     uploaderName: "Dr Brian",
-    uploadedAt: "2026-12-27T07:00:00"
+    uploadedAt: "2026-4-27T07:00:00"
   },
   {
     id: "update-010",
@@ -99,7 +99,7 @@ const mediaItems = [
     mediaType: "image",
     hashtags: ["Exams", "Humanities", "KIUT"],
     uploaderName: "Prof Allex",
-    uploadedAt: "2026-12-27T07:00:00"
+    uploadedAt: "2026-12-1T07:00:00"
   }
 ];
 
