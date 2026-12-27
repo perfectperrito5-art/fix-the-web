@@ -16,18 +16,84 @@ const periods = ["Today", "Yesterday", "This week", "This month"];
 let activePeriodIndex = 0;
 
 /*
- * Preview records establish the media structure before the upload form exists.
- * The future form should create records with this same shape:
- * { id, mediaUrl, mediaType, hashtags, uploaderName, uploadedAt }.
+ * Homepage demo media.
+ * Keep media paths relative to index.html and preserve the original files.
+ * Record shape: { id, mediaUrl, mediaType, hashtags, uploaderName, uploadedAt }.
  */
-const mediaItems = Array.from({ length: 15 }, (_, index) => ({
-  id: `preview-${index + 1}`,
-  mediaUrl: "",
-  mediaType: "image",
-  hashtags: ["KIUTSO", "TAFES", "AFYA", "ICT", "TECH", "CYBER", "LAW", "EDUCATION", "SPORTS"].slice(index % 5, (index % 5) + 3),
-  uploaderName: "Uploader name",
-  uploadedAt: new Date(Date.UTC(2026, 11, 27, 15, 0) - index * 60000).toISOString()
-}));
+const mediaItems = [
+  {
+    id: "update-001",
+    mediaUrl: "images/general/AWS.jpeg",
+    mediaType: "image",
+    hashtags: ["AWS", "Technology", "Training"],
+    uploaderName: "KIUT",
+    uploadedAt: "2026-12-27T15:00:00"
+  },
+  {
+    id: "update-002",
+    mediaUrl: "images/general/chapel.webp",
+    mediaType: "image",
+    hashtags: ["Chapel", "CampusLife", "KIUT"],
+    uploaderName: "KIUT",
+    uploadedAt: "2026-12-27T14:00:00"
+  },
+  {
+    id: "update-003",
+    mediaUrl: "images/general/cyberDec.jpeg",
+    mediaType: "image",
+    hashtags: ["Cybersecurity", "DigitalClub", "Technology"],
+    uploaderName: "KIUT",
+    uploadedAt: "2026-12-27T13:00:00"
+  },
+  {
+    id: "update-004",
+    mediaUrl: "images/general/entrepre.jpeg",
+    mediaType: "image",
+    hashtags: ["Entrepreneurship", "Innovation", "Students"],
+    uploaderName: "KIUT",
+    uploadedAt: "2026-12-27T12:00:00"
+  },
+  {
+    id: "update-005",
+    mediaUrl: "images/general/kiutgradu.jpeg",
+    mediaType: "image",
+    hashtags: ["Graduation", "KIUT", "Achievement"],
+    uploaderName: "KIUT",
+    uploadedAt: "2026-12-27T11:00:00"
+  },
+  {
+    id: "update-006",
+    mediaUrl: "images/general/law.jpeg",
+    mediaType: "image",
+    hashtags: ["Law", "Students", "KIUT"],
+    uploaderName: "KIUT",
+    uploadedAt: "2026-12-27T10:00:00"
+  },
+  {
+    id: "update-007",
+    mediaUrl: "images/general/leadership.webp",
+    mediaType: "image",
+    hashtags: ["Leadership", "CampusLife", "Students"],
+    uploaderName: "KIUT",
+    uploadedAt: "2026-12-27T09:00:00"
+  },
+  {
+    id: "update-008",
+    mediaUrl: "images/general/tafesXMAS.jpeg",
+    mediaType: "image",
+    hashtags: ["TAFES", "Christmas", "CampusLife"],
+    uploaderName: "KIUT",
+    uploadedAt: "2026-12-27T08:00:00"
+  },
+  {
+    id: "update-009",
+    mediaUrl: "images/general/tamsaafya.jpeg",
+    mediaType: "image",
+    hashtags: ["TAMSA", "Health", "CampusLife"],
+    uploaderName: "KIUT",
+    uploadedAt: "2026-12-27T07:00:00"
+  }
+];
 
 const moonIcon = '<svg class="theme-toggle__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.4 8.4 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"/></svg>';
 const sunIcon = '<svg class="theme-toggle__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>';
